@@ -1,0 +1,16 @@
+INVOICE
+Northwind IT Services Inc
+456 Tech Park
+Invoice: NW-2026-0199
+Issue Date: 2026-03-01
+Due Date: 2026-03-15
+
+Services rendered: Q1 2026 managed IT support
+Amount: USD 19,890.00
+
+Subtotal: 19,890.00
+Tax: 0.00
+TOTAL: 19,890.00
+
+Payment: Net 45. Bank account US-NW-332211.
+Northwind IT — Enterprise support.

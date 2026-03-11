@@ -1,0 +1,14 @@
+INVOICE
+Unknown Vendor / Generic Supplier
+No verified address
+Invoice #: INV-2024-1001
+Date: 2026-02-28
+Due: Immediate
+
+Description              Amount
+Consulting services     10,000.00 USD
+
+Total: 10,000.00
+Wire to: UNVERIFIED-123456
+
+Note: This invoice number may already exist in system (duplicate check).

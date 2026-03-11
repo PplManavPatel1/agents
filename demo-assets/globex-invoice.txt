@@ -1,0 +1,13 @@
+INVOICE
+Globex Logistics GmbH
+Invoice No: GL-EU-7788
+Date: 2026-03-05
+Due: 2026-04-04
+
+Freight and logistics — March 2026
+Amount: EUR 4,250.00
+VAT: 0 (reverse charge)
+Total: EUR 4,250.00
+
+Bank: EU-GBX-778899
+Payment terms: 30 days.
